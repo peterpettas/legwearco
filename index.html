@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<meta name="description" content="#### DESCRIPTION HERE ####">
+	<meta name="keywords" content="#### COMMA SEPERATED HERE ####">
+	<title>Legwear Co</title>
+
+	<!-- Compiled Stylesheet -->
+	<link href="assets/prod/css/main.css" rel="stylesheet">
+
+	<!-- Font Awesome -->
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.13.0/css/all.min.css">
+	<!-- {% assign current = product.selected_or_first_available_variant.id %} -->
+
+	<!-- <script type="text/javascript">
+		window.product = {
+			{
+				product | json
+			}
+		} || {};
+	</script> -->
+	<script type="text/javascript" src="https://www.bugherd.com/sidebarv2.js?apikey=cckn5xmsxwbakcin0t9r7w" async="true">
+	</script>
+</head>
+
+<body>
+
+<!-- Standard Header -->
+<header class="fixed-top">
+	<div class="container">
+		<div class="row justify-content-between align-items-center">
+			<div class="header-logo">
+				<img class="lazyload" data-original-src="./assets/prod/images/logo.png" data-sizes="auto" alt="NAME OF COMPANY">
+			</div>
+			<a href="mailto:hey@thelegwearco.com.au" class="header-phone d-flex align-items-center">
+				<div class="phone-icon mr-md-2">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 181.352 181.352" xml:space="preserve">
+						<path fill="currentColor" d="M169.393,167.37l-14.919,9.848c-9.604,6.614-50.531,14.049-106.211-53.404
+							C-5.415,58.873,9.934,22.86,17.134,14.555L29.523,1.678c2.921-2.491,7.328-2.198,9.839,0.811l32.583,38.543l0.02,0.02
+							c2.384,2.824,2.306,7.22-0.83,9.868v0.029l-14.44,10.415c-5.716,5.667-0.733,14.587,5.11,23.204l27.786,32.808
+							c12.926,12.477,20.009,18.241,26.194,14.118l12.008-13.395c2.941-2.472,7.328-2.169,9.839,0.821l32.603,38.543v0.02
+							C172.607,160.316,172.519,164.703,169.393,167.37z"/>
+					</svg>
+
+				</div>
+				<div class="phone-text d-none d-md-flex flex-column">
+					<span>Have Questions?</span>
+					<em>hey@thelegwearco.com.au</em>
+				</div>
+			</a>
+		</div>
+	</div>
+</header>
+
+
+<!-- SECTIONS IN HERE (can be found in template-sections.html) -->
+<!-- Hero - Centered Content -->
+<section class="hero-right-aligned">
+	<!-- <div class="background-image-container semi-transparent-bg-light">
+		<img class="lazyload" data-sizes="auto" data-original-src="./assets/prod/images/placeholder.jpg">
+	</div> -->
+	<div class="container">
+		<div class="row justify-content-center">
+			<div class="col-12 col-md-7">
+				<div class="single-product-images image-container">
+				<!-- {% for image in product.images %} -->
+				<a data-fancybox="gallery" href="javascript:;" class="text-center" data-thumb="./assets/prod/images/main-product-img.jpg">
+					<img class="image-zoom lazyload max-width-image" data-sizes="auto"
+						data-original-src="./assets/prod/images/main-product-img.jpg">
+				</a>
+				<a data-fancybox="gallery" href="javascript:;" class="text-center" data-thumb="./assets/prod/images/main-product-tights.jpg">
+					<img class="image-zoom lazyload max-width-image" data-sizes="auto"
+						data-original-src="./assets/prod/images/main-product-tights.jpg">
+				</a>
+				<a data-fancybox="gallery" href="javascript:;" class="text-center" data-thumb="./assets/prod/images/gift-card.jpg">
+					<img class="image-zoom lazyload max-width-image" data-sizes="auto"
+						data-original-src="./assets/prod/images/gift-card.jpg">
+				</a>
+				<a data-fancybox="gallery" href="javascript:;" class="text-center" data-thumb="./assets/prod/images/box.jpg">
+					<img class="image-zoom lazyload max-width-image" data-sizes="auto"
+						data-original-src="./assets/prod/images/box.jpg">
+				</a>
+				<a data-fancybox="gallery" href="javascript:;" class="text-center" data-thumb="./assets/prod/images/model-tights.jpg">
+					<img class="image-zoom lazyload max-width-image" data-sizes="auto"
+						data-original-src="./assets/prod/images/model-tights.jpg">
+				</a>
+				<!-- {% endfor %} -->
+				</div>
+				<div class="single-product-images-nav">
+					<!-- {% for image in product.images %} -->
+					<div data-thumb="./assets/prod/images/main-product-img.jpg">
+						<img class="img-fluid mx-auto lazyload max-width-image" data-sizes="auto"
+							data-original-src="./assets/prod/images/main-product-img.jpg">
+					</div>
+					<div data-thumb="./assets/prod/images/main-product-tights.jpg">
+						<img class="img-fluid mx-auto lazyload max-width-image" data-sizes="auto"
+							data-original-src="./assets/prod/images/main-product-tights.jpg">
+					</div>
+					<div data-thumb="./assets/prod/images/gift-card.jpg">
+						<img class="img-fluid mx-auto lazyload max-width-image" data-sizes="auto"
+							data-original-src="./assets/prod/images/gift-card.jpg">
+					</div>
+					<div data-thumb="./assets/prod/images/box.jpg">
+						<img class="img-fluid mx-auto lazyload max-width-image" data-sizes="auto"
+							data-original-src="./assets/prod/images/box.jpg">
+					</div>
+					<div data-thumb="./assets/prod/images/model-tights.jpg">
+						<img class="img-fluid mx-auto lazyload max-width-image" data-sizes="auto"
+							data-original-src="./assets/prod/images/model-tights.jpg">
+					</div>
+					<!-- {% endfor %} -->
+				</div>
+				<!-- Slider Nav -->
+				<div class="prev-prod-gal prev">
+					<svg version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+						x="0px" y="0px" viewBox="0 0 240.823 240.823" style="enable-background:new 0 0 240.823 240.823;"
+						xml:space="preserve">
+						<path id="Chevron_Right" d="M57.633,129.007L165.93,237.268c4.752,4.74,12.451,4.74,17.215,0c4.752-4.74,4.752-12.439,0-17.179
+							l-99.707-99.671l99.695-99.671c4.752-4.74,4.752-12.439,0-17.191c-4.752-4.74-12.463-4.74-17.215,0L57.621,111.816
+							C52.942,116.507,52.942,124.327,57.633,129.007z" />
+					</svg>
+				</div>
+				<div class="next-prod-gal next">
+					<svg version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+						x="0px" y="0px" viewBox="0 0 240.823 240.823" style="enable-background:new 0 0 240.823 240.823;"
+						xml:space="preserve">
+						<path id="Chevron_Right_1_" d="M183.189,111.816L74.892,3.555c-4.752-4.74-12.451-4.74-17.215,0c-4.752,4.74-4.752,12.439,0,17.179
+							l99.707,99.671l-99.695,99.671c-4.752,4.74-4.752,12.439,0,17.191c4.752,4.74,12.463,4.74,17.215,0l108.297-108.261
+							C187.881,124.315,187.881,116.495,183.189,111.816z" />
+					</svg>
+				</div>
+			</div>
+			<div class="col-12 col-md-5 mt-5 mt-md-0">
+				<h4 class="eyebrow d-none d-md-block">THE LEGWEAR CO.</h4>
+				<h1>50 DENIER - 2 PACK</h1>
+				<div class="price">$59.95 <del>$119.90</del></div>
+				<div class="subheadline mx-auto">
+					<ul>
+						<li><i class="fas fa-check"></i>
+							<p><strong>2x BONUS Pairs</strong> Of 120 Denier Moisturizing Support Tights, Scientifically Designed To Nourish Your Skin (Value $119.90)</p>
+						</li>
+						<li><i class="fas fa-check"></i>
+							<p><strong>Free Carbon Neutral Shipping</strong> - Same Day Dispatch</p>
+						</li>
+						<li><i class="fas fa-check"></i>
+							<p>25% OFF <strong>“Refer Your Girlfriend”</strong> Gift Card So Your Friends Can Grab A Pair Of Eco Tights,
+								Too!</p>
+						</li>
+						<li><i class="fas fa-check"></i>
+							<p>Membership To Our <strong>VIP Legwear Community</strong> And Access To Exclusive Deals & Discounts</p>
+						<li>
+					</ul>
+				</div>
+				<p class="stock-warning">ONLY <!-- {{ product.stock }} --> 64 LEFT! HURRY UP</p>
+				<form class="btn-section text-center">
+					<!-- {%- for value in option.values -%}
+						{%- assign variant_label_state = true -%}
+
+						{%- if product.options.size == 1 -%}
+							{%- unless product.variants[forloop.index0].available -%}
+							{%- assign variant_label_state = false -%}
+							{%- endunless -%}
+						{%- endif -%}
+
+						<input type="radio"
+							{% if option.selected_value == value %} checked="checked"{% endif %}
+							{% unless variant_label_state %} disabled="disabled"{% endunless %}
+							value="{{ value | escape }}"
+							data-index="option{{ forloop.index }}"
+							name="{{ option.name | handleize }}"
+							id="ProductSelect-option-{{ option.name | handleize }}-{{ value | escape }}">
+						<label for="ProductSelect-option-{{ option.name | handleize }}-{{ value | escape }}">
+							{{ value | escape }}
+						</label>
+					{%- endfor -%}
+					<div class="product-quantity py-4">
+						<span>Quantity</span>
+						<input min="1" type="number" class="count" id="quantity" name="quantity" value="1">
+						<span class="plus">+</span>
+						<span class="minus">-</span>
+					</div> -->
+					<input type="hidden" id="variant-id" name="id" value="{{ current }}">
+					<a class="btn btn-primary">ADD TO CART</a>
+					<img class="img-fluid lazyload view-animation fade-top max-width-image w-75 mb-4" data-sizes="auto" data-original-src="./assets/prod/images/payment-methods.png">
+					<p><span>120-Day Satisfaction Guarantee</span></p>
+					<p><i class="fas fa-shipping-fast"></i> FREE DELIVERY</p>
+				</form>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!--Featured In Band Section - Logo Row w/ Mobile Slider -->
+<section class="featured-in bg-light less-pad">
+	<div class="container-fluid">
+		<div class="row justify-content-center align-items-center">
+			<div class="col-12">
+				<h5 class="text-center mb-xl-0">as seen in</h5>
+			</div>
+			<div class="col-12 col-xl-8">
+				<div class="row slider align-items-center justify-content-center mb-4">
+					<div class="col slide text-center">
+						<img class="lazyload img-fluid max-width-image" data-sizes="auto"
+							data-original-src="./assets/prod/images/logos1.png">
+					</div>
+					<div class="col slide text-center">
+						<img class="lazyload img-fluid max-width-image" data-sizes="auto"
+							data-original-src="./assets/prod/images/logos2.png">
+					</div>
+					<div class="col slide text-center">
+						<img class="lazyload img-fluid max-width-image" data-sizes="auto"
+							data-original-src="./assets/prod/images/logos3.png">
+					</div>
+					<div class="col slide text-center">
+						<img class="lazyload img-fluid max-width-image" data-sizes="auto"
+							data-original-src="./assets/prod/images/logos4.png">
+					</div>
+				</div>
+				<div class="row slider align-items-center justify-content-center">
+					<div class="col slide text-center">
+						<img class="lazyload img-fluid max-width-image" data-sizes="auto"
+							data-original-src="./assets/prod/images/logos5.png">
+					</div>
+					<div class="col slide text-center">
+						<img class="lazyload img-fluid max-width-image" data-sizes="auto"
+							data-original-src="./assets/prod/images/logos6.png">
+					</div>
+					<div class="col slide text-center">
+						<img class="lazyload img-fluid max-width-image" data-sizes="auto"
+							data-original-src="./assets/prod/images/logos7.png">
+					</div>
+					<div class="col slide text-center">
+						<img class="lazyload img-fluid max-width-image" data-sizes="auto"
+							data-original-src="./assets/prod/images/logos8.png">
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- One Column - Centered Content -->
+<section class="single-column italian-made less-pad">
+	<div class="container">
+		<div class="row justify-content-center">
+			<div class="col-md-10 col-lg-6 text-center">
+				<h4 class="eyebrow d-none d-md-block">WASTING MONEY ON CHEAP TIGHTS THAT LADDER AND PILL AFTER ONE WASH?</h4>
+				<h2>Italian Made Eco Tights That Won’t Ladder, Pill Or Lose Shape - GUARANTEED. Try Them Risk Free For 120 Days Or Your Money Back</h2>
+			</div>
+			<div class="col-md-8">
+				<div class="video-preview-container video-container mb-5">
+					<iframe class="video-iframe" src="https://www.youtube.com/embed/plBDF5CWjjw?rel=0&enablejsapi=1"
+						frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
+						allowfullscreen></iframe>
+					<div class="overlay"></div>
+					<button class="play-button inline-video-trigger" data-video-id="plBDF5CWjjw">
+						<img class="lazyload img-fluid max-width-image" data-sizes="auto" data-original-src="assets/prod/images/icon-play.png" alt="">
+					</button>
+				</div>
+			</div>
+		</div>
+		<div class="row justify-content-center">
+			<div class="col-md-8 col-lg-6">
+				<div class="btn-section text-center">
+					<a href="#claim-your-free-consultation" class="btn btn-primary">get yours now</a>
+					<p> 120-Day Satisfaction Guarantee </p>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- Two Column - Image Right, Content Left -->
+<section class="two-column aussie-map less-pad">
+	<div class="container">
+		<div class="row align-items-center">
+			<div class="col-lg-6 order-last order-lg-first">
+				<h2>Join Thousands Of Aussie Women Who Are Feeling Confident And Comfortable In Our Italian Made Eco Tights</h2>
+				<p>If you’re like most women, you have a love-hate relationship with tights. On one hand they make you
+					feel elegant and comfortable… But on the other hand they fall down, slip, pill, tear and ladder –
+					leaving you feeling untidy and ashamed. You wear them once, and then throw them away. The relentless
+					cycle.</p>
+					<p>We are The Legwear Co. - and we’ve listened to the pleas of real women. We’ve created tights that
+					fit, shape and compliment your figure – leaving you feeling confident and comfortable each and every
+					day. And best of all – our 50 Denier ECO tights are
+					comfortable, durable, and designed to last.</p>
+			</div>
+			<div class="col-lg-6 text-center order-first order-lg-last">
+				<img class="img-fluid lazyload mb-5 mb-lg-0 view-animation fade-left max-width-image" data-sizes="auto"
+					data-original-src="./assets/prod/images/women-feel-great.png">
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- Two Column - Image Left, Content Right -->
+<section class="two-column fed-up">
+	<div class="container-fluid">
+		<div class="row align-items-center">
+			<div class="col-lg-6 text-center pl-0">
+				<img class="img-fluid lazyload mb-5 mb-lg-0 view-animation fade-right max-width-image" data-sizes="auto"
+					data-original-src="./assets/prod/images/thousand-model.png">
+			</div>
+			<div class="col-md-5 offset-md-1">
+				<h2>Fed Up With Wasting Over $1000 Each Year On Cheap And Nasty Tights That Don’t Last The Day?</h2>
+				<p>Australian women have been forced into the cycle of hosiery hell. Buying pair after pair, and
+					spending thousands of dollars each year… only to have them fall apart after one day of wear! It’s
+					appalling. So what makes The Legwear Co. different?</p>
+					<p>Behind our range of products is 7 years of solid research. We have worked tirelessly with the
+					world's best yarn producers and hosiery manufacturers to bring you our 50 Denier ECO tights. Our
+					tights will stand the test of time, and save you thousands of dollars in the process…</p>
+				<div class="btn-section text-center">
+					<a href="#claim-your-free-consultation" class="btn btn-primary">get yours now</a>
+					<p> 120-Day Satisfaction Guarantee </p>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- One Column - Centered Content -->
+<section class="single-column less-pad triple-col-model">
+	<div class="container-fluid">
+		<div class="row justify-content-center align-items-center align-items-xl-stretch">
+			<div class="col px-0">
+				<img class="img-fluid lazyload mb-5 mb-lg-0 view-animation fade-right max-width-image" data-sizes="auto" data-original-src="./assets/prod/images/col-one-model.jpg">
+			</div>
+			<div class="col-12 col-md-7 col-lg-5 text-left hover-box">
+				<h2 class="text-center">How You Can Avoid The Vicious Cycle Of Fast Fashion With Our 100% Recycled Eco Tights</h2>
+				<p>Did you know that 103 000 000kg of hosiery winds up in landfill every single year? Yep – it weighs
+					more than 1330 double decker buses. You see, hosiery is the ‘single-use-plastic’ of the fashion
+					industry - and the main culprit? Tights.</p>
+				<p>Truth be told, making poor quality tights is a tactic used by textile labels to get you to spend
+					more money. Making products that stand the test of time isn’t good for their back pocket.
+					Thankfully, we are recovering as much waste hosiery as we possibly can. And when you shop at The
+					Legwear Co., you can give yourself a pat on the back for resisting the plague of fast fashion.</p>
+				<div class="btn-section text-center">
+					<a href="#claim-your-free-consultation" class="btn btn-primary">get yours now</a>
+					<p> 120-Day Satisfaction Guarantee </p>
+				</div>
+			</div>
+			<div class="col px-0">
+				<img class="img-fluid lazyload mb-5 mb-lg-0 view-animation fade-left max-width-image" data-sizes="auto" data-original-src="./assets/prod/images/col-two-model.jpg">
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- Video Gallery Section -->
+<section class="single-column less-pad video-gallery">
+	<div class="container">
+		<div class="row justify-content-center">
+			<div class="col-md-8 col-lg-6 text-center">
+				<h2>Our Customers Love The Way They Look And Feel In Our Eco Tights…</h2>
+			</div>
+			<div class="col-12 text-center">
+				<p>Video Gallery Here</p>
+			</div>
+		</div>
+		<div class="row justify-content-center">
+			<div class="col-md-8 col-lg-6">
+				<div class="btn-section text-center">
+					<a href="#claim-your-free-consultation" class="btn btn-primary">get yours now</a>
+					<p> 120-Day Satisfaction Guarantee </p>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- Two Column - Image Right, Content Left -->
+<section class="two-column aussie-map less-pad">
+	<div class="container">
+		<div class="row align-items-center">
+			<div class="col-lg-6 order-last order-lg-first">
+				<h2>It Took Years Of Vigorous Testing And Innovation To Bring You The Most Durable Tights On The Market…</h2>
+				<p>Our founder, Daniel Clayton, first fell in love with fashion at a very young age. He would go to work
+					with his father in a textile business - some of his earliest and most cherished memories. Since this
+					time, he knew he was destined for a career in fashion…</p>
+				<p>Fast-forward to now, he has spent over 12 years working in textiles – coming up with innovative
+					technologies, testing new styles, and experimenting with new techniques. This exploration led him to
+					realize the current problem with women’s cheap hosiery –and now, The Legwear Co. are proud to offer
+					the highest quality tights on the market.</p>
+			</div>
+			<div class="col-lg-6 text-center order-first order-lg-last">
+				<img class="img-fluid lazyload mb-5 mb-lg-0 view-animation fade-left max-width-image" data-sizes="auto"
+					data-original-src="./assets/prod/images/test-legs.png">
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- Two Column - Image Left, Content Right -->
+<section class="two-column aussie-map less-pad tights-grid">
+	<div class="container">
+		<div class="row align-items-center">
+			<div class="col-lg-6 text-center">
+				<img class="img-fluid lazyload mb-5 mb-lg-0 view-animation fade-right max-width-image" data-sizes="auto"
+					data-original-src="./assets/prod/images/legs-shots.png">
+			</div>
+			<div class="col-lg-5 offset-md-1">
+				<h2>What Exactly Goes Into Our Italian Made 50 Denier ECO tights?</h2>
+				<p>Nowadays, the term “ethical” is thrown around a lot by fashion labels. And unfortunately, there are
+					brands out there that don’t follow through with their environmental commitment. At The Legwear Co. –
+					we put our money where our mouth is.</p>
+				<p>We are proud to say that our 50 Denier ECO tights are made from 100% recycled materials. We use the
+					most innovative yarns on the market for comfort, strength, elasticity, flexibility and resilience.
+					Unlike most tights that carry the “one pair, one wear” mentality, our revolutionary 50 Denier ECO
+					tights are crafted in Italy and made to last.</p>
+				<div class="btn-section text-center">
+					<a href="#claim-your-free-consultation" class="btn btn-primary">get yours now</a>
+					<p> 120-Day Satisfaction Guarantee </p>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- One Column - Centered Content -->
+<section class="single-column less-pad clinically">
+	<div class="container">
+		<div class="row justify-content-center">
+			<div class="col-md-9 col-lg-7 text-center">
+				<img class="img-fluid lazyload mb-5 view-animation fade-top" data-sizes="auto" data-original-src="./assets/prod/images/logo-circle.png">
+				<h2>Our Tights Are Clinically Tested To Last Over 100 Washes – So You Can Love Your Legs, For Longer</h2>
+			</div>
+			<div class="col-md-8 col-lg-6">
+				<p>The Legwear Co.. is changing the hosiery industry – one pair of tights at a time. We’ve created one
+					of the world’s first Eco-friendly, durable and high-quality tights -that also ooze style and
+					sophistication.</p>
+				<p>Unlike other tights on the market, our 50 Denier Eco Tights have been through rigorous testing so
+					you can be rest assured they won’t tear, ladder or pill. They’re clinically trialled to last over
+					100 washes – and they’re so durable that they can hold the weight of a human. That’s right – we even
+					tried hanging from them. And best of all – they feel like you’re wearing nothing at all.</p>
+			</div>
+		</div>
+		<div class="row justify-content-center">
+			<div class="col-md-8 col-lg-6">
+				<div class="btn-section text-center">
+					<a href="#claim-your-free-consultation" class="btn btn-primary">get yours now</a>
+					<p> 120-Day Satisfaction Guarantee </p>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- One Column - Centered Content -->
+<section class="single-column less-pad reviews">
+	<div class="container">
+		<div class="row justify-content-center">
+			<div class="col-md-9 col-lg-7 text-center">
+				<h2>Australian Women Can’t Stop Raving About These Italian-Made Tights…</h2>
+				<img class="img-fluid lazyload mb-5 view-animation fade-top review-logo" data-sizes="auto" data-original-src="./assets/prod/images/reviews-logo.png">
+			</div>
+			<div class="col-md-12">
+				<img class="img-fluid mx-auto d-none d-md-block lazyload mb-5 max-width-image" data-sizes="auto"
+					data-original-src="./assets/prod/images/testimonials.png">
+				<div class="slider d-md-none">
+						<img class="lazyload img-fluid mx-auto max-width-image" data-sizes="auto" data-original-src="assets/prod/images/review1.jpg">
+						<img class="lazyload img-fluid mx-auto max-width-image" data-sizes="auto" data-original-src="assets/prod/images/review2.jpg">
+						<img class="lazyload img-fluid mx-auto max-width-image" data-sizes="auto" data-original-src="assets/prod/images/review3.jpg">
+						<img class="lazyload img-fluid mx-auto max-width-image" data-sizes="auto" data-original-src="assets/prod/images/review4.jpg">
+						<img class="lazyload img-fluid mx-auto max-width-image" data-sizes="auto" data-original-src="assets/prod/images/review5.jpg">
+						<img class="lazyload img-fluid mx-auto max-width-image" data-sizes="auto" data-original-src="assets/prod/images/review6.jpg">
+						<img class="lazyload img-fluid mx-auto max-width-image" data-sizes="auto" data-original-src="assets/prod/images/review7.jpg">
+						<img class="lazyload img-fluid mx-auto max-width-image" data-sizes="auto" data-original-src="assets/prod/images/review8.jpg">
+						<img class="lazyload img-fluid mx-auto max-width-image" data-sizes="auto" data-original-src="assets/prod/images/review9.jpg">
+						<img class="lazyload img-fluid mx-auto max-width-image" data-sizes="auto" data-original-src="assets/prod/images/review10.jpg">
+				</div>
+			</div>
+		</div>
+		<div class="row justify-content-center">
+			<div class="col-md-8 col-lg-6">
+				<div class="btn-section text-center">
+					<a href="#claim-your-free-consultation" class="btn btn-primary">get yours now</a>
+					<p> 120-Day Satisfaction Guarantee </p>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- Two Column - Image Right, Content Left -->
+<section class="two-column less-pad list-tights">
+	<div class="container">
+		<div class="row justify-content-center">
+			<div class="col-md-8 col-lg-7 text-center order-first mb-5">
+				<h2>Never Have Another Wardrobe Malfunction Again…</h2>
+			</div>
+			<div class="col-lg-6 order-last order-lg-first">
+				<ul>
+					<li>
+						<img class="img-fluid lazyload mb-5 mb-lg-0 view-animation fade-top" data-sizes="auto" data-original-src="./assets/prod/images/measure.png">
+						<p>
+							<strong>No Saggy Crotch</strong><br>
+						Say goodbye to the constant reshuffling and pulling up – our 50 Denier ECO tights come in a range of sizes, so you can always get the perfect fit.</p>
+					</li>
+					<li>
+						<img class="img-fluid lazyload mb-5 mb-lg-0 view-animation fade-top" data-sizes="auto" data-original-src="./assets/prod/images/niddle.png">
+						<p>
+							<strong>No Pills, Ladders or Tears</strong><br>
+						Unlike most hosiery that is designed to ladder or tear – The Legwear Co.. tights are built to stand the test of time.</p>
+					</li>
+					<li>
+						<img class="img-fluid lazyload mb-5 mb-lg-0 view-animation fade-top" data-sizes="auto" data-original-src="./assets/prod/images/doll.png">
+						<p>
+							<strong>Guaranteed Comfort</strong><br>
+						We value comfort above all – so if you’re not completely blown away with the comfort of our tights, we’ll refund you every last cent.</p>
+					</li>
+					<li>
+						<img class="img-fluid lazyload mb-5 mb-lg-0 view-animation fade-top" data-sizes="auto" data-original-src="./assets/prod/images/drop.png">
+						<p>
+							<strong>Moisturising Control</strong><br>
+						Our advanced technology helps to regulate your temperature – keeping you cool or warm when it’s needed the most. *for 60D and 120D only</p>
+					</li>
+					<li>
+						<img class="img-fluid lazyload mb-5 mb-lg-0 view-animation fade-top" data-sizes="auto" data-original-src="./assets/prod/images/recycle.png">
+						<p>
+							<strong>Recyclable Packing</strong><br>
+						Even our packaging looks after the planet – you can be rest assured our tights won’t be wrapped in any single-use plastic.</p>
+					</li>
+					<li>
+						<img class="img-fluid lazyload mb-5 mb-lg-0 view-animation fade-top" data-sizes="auto" data-original-src="./assets/prod/images/plant.png">
+						<p>
+							<strong>Low Carbon Footprint</strong><br>
+						We’re conscious of the mark we leave on our planet – so much so that everything we do, from materials to production, considers our carbon footprint.</p>
+					</li>
+				</ul>
+			</div>
+			<div class="col-lg-6 text-center order-first order-lg-last">
+				<ul>
+					<li>
+						<img class="img-fluid lazyload mb-5 mb-lg-0 view-animation fade-top" data-sizes="auto" data-original-src="./assets/prod/images/thread-roll.png">
+						<p><strong>50 Denier</strong><br>
+						With just the right amount of thickness and opacity - our 50 Denier ECO tights are perfect for those
+							colder, winter months.</p>
+					</li>
+				</ul>
+				<img class="img-fluid lazyload mb-5 mb-lg-0 view-animation fade-left max-width-image" data-sizes="auto" data-original-src="./assets/prod/images/list-legs.png">
+			</div>
+		</div>
+		<div class="row justify-content-center">
+			<div class="col-md-8 col-lg-6">
+				<div class="btn-section text-center">
+					<a href="#claim-your-free-consultation" class="btn btn-primary">get yours now</a>
+					<p> 120-Day Satisfaction Guarantee </p>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- One Column - Centered Content -->
+<section class="single-column aussie-map less-pad">
+	<div class="container">
+		<div class="row justify-content-center">
+			<div class="col-md-9 col-lg-7 text-center">
+				<h2>See For Yourself Why Our customers Love Our Eco Tights…</h2>
+			</div>
+			<div class="col-md-10 text-center">
+				<img class="img-fluid lazyload mb-5 mb-lg-0 view-animation fade-top mx-auto max-width-image" data-sizes="auto"
+					data-original-src="./assets/prod/images/leg-grid.png">
+			</div>
+		</div>
+		<div class="row justify-content-center">
+			<div class="col-md-8 col-lg-6">
+				<div class="btn-section text-center mt-5">
+					<a href="#claim-your-free-consultation" class="btn btn-primary">get yours now</a>
+					<p> 120-Day Satisfaction Guarantee </p>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- One Column - Centered Content -->
+<section class="single-column less-pad size-table">
+	<div class="container">
+		<div class="row justify-content-center">
+			<div class="col-md-9 col-lg-7 text-center">
+				<h2>Our Sleek, Fitted And Long-Lasting Eco Tights Come In All Shapes And Sizes...</h2>
+			</div>
+			<div class="col-md-10">
+				<div class="table-responsive">
+					<table class="table table-bordered">
+						<thead>
+							<tr>
+								<th scope="col"></th>
+								<th scope="col" colspan="11">WEIGHT (KG)</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr>
+								<th scope="row">HEIGHT (CM)</th>
+								<td>50</td>
+								<td>55</td>
+								<td>60</td>
+								<td>65</td>
+								<td>70</td>
+								<td>75</td>
+								<td>80</td>
+								<td>85</td>
+								<td>90</td>
+								<td>95</td>
+								<td>100</td>
+							</tr>
+							<tr>
+								<th scope="row">&#60;150</th>
+								<td class="bg-small"></td>
+								<td class="bg-small"></td>
+								<td class="bg-small"></td>
+								<td class="bg-small"></td>
+								<td class="bg-small"></td>
+								<td class="bg-medium"></td>
+								<td class="bg-medium"></td>
+								<td class="bg-medium"></td>
+								<td></td>
+								<td></td>
+								<td></td>
+							</tr>
+							<tr>
+								<th scope="row">151 - 155</th>
+								<td class="bg-small"></td>
+								<td class="bg-small"><strong>S</strong></td>
+								<td class="bg-small"></td>
+								<td class="bg-small"></td>
+								<td class="bg-medium"></td>
+								<td class="bg-medium"><strong>M</strong></td>
+								<td class="bg-medium"></td>
+								<td></td>
+								<td></td>
+								<td><strong>L</strong></td>
+								<td></td>
+							</tr>
+							<tr>
+								<th scope="row">156 - 160</th>
+								<td class="bg-small"></td>
+								<td class="bg-small"></td>
+								<td class="bg-small"></td>
+								<td class="bg-medium"></td>
+								<td class="bg-medium"></td>
+								<td class="bg-medium"></td>
+								<td></td>
+								<td></td>
+								<td></td>
+								<td></td>
+								<td></td>
+							</tr>
+							<tr>
+								<th scope="row">161 - 165</th>
+								<td class="bg-small"></td>
+								<td class="bg-small"></td>
+								<td class="bg-medium"></td>
+								<td class="bg-medium"></td>
+								<td class="bg-medium"></td>
+								<td class="bg-medium"></td>
+								<td></td>
+								<td></td>
+								<td></td>
+								<td></td>
+								<td></td>
+							</tr>
+							<tr>
+								<th scope="row">166 - 170</th>
+								<td class="bg-small"></td>
+								<td class="bg-medium"></td>
+								<td class="bg-medium"></td>
+								<td class="bg-medium"></td>
+								<td class="bg-medium"></td>
+								<td></td>
+								<td></td>
+								<td></td>
+								<td></td>
+								<td></td>
+								<td></td>
+							</tr>
+							<tr>
+								<th scope="row">171 - 175</th>
+								<td class="bg-medium"></td>
+								<td class="bg-medium"></td>
+								<td class="bg-medium"></td>
+								<td class="bg-medium"></td>
+								<td class="bg-medium"></td>
+								<td></td>
+								<td></td>
+								<td></td>
+								<td></td>
+								<td></td>
+								<td></td>
+							</tr>
+							<tr>
+								<th scope="row">176 - 180+</th>
+								<td class="bg-medium"></td>
+								<td class="bg-medium"></td>
+								<td class="bg-medium"></td>
+								<td class="bg-medium"></td>
+								<td></td>
+								<td></td>
+								<td></td>
+								<td></td>
+								<td></td>
+								<td></td>
+								<td></td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</div>
+		</div>
+		<div class="row justify-content-center">
+			<div class="col-md-8 col-lg-6">
+				<div class="btn-section text-center mt-5">
+					<a href="#claim-your-free-consultation" class="btn btn-primary">get yours now</a>
+					<p> 120-Day Satisfaction Guarantee </p>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- One Column - Centered Content -->
+<section class="single-column aussie-map less-pad guarantee">
+	<div class="container">
+		<div class="row justify-content-center">
+			<div class="col-md-8 col-lg-6 text-center mb-5">
+				<img class="img-fluid lazyload mb-5 view-animation fade-top max-width-image star" data-sizes="auto"
+					data-original-src="./assets/prod/images/star.png">
+				<h2 class="guar-title">Double Guarantee</h2>
+				<h2 class="mt-5">The Legwear Co Outrageous Double Guarantee...</h2>
+			</div>
+			<div class="col-md-12">
+				<ul>
+					<li>
+						<h6>Your Peace Of Mind 120-Day Guarantee</h6>
+						<p>We have worked tirelessly to bring you our break-through range of tights that are built to last. And we’re so
+							certain that you will love them, that we have an unbelievable 120-Day Peace Of Mind Guarantee. If for any
+							reason you find that you aren’t comfortable in your tights, or they end up with a ladder or pill after only a
+							few washes, we’ll refund you every single cent you paid. No questions asked!</p>
+					</li>
+					<li>
+						<h6>Return Your Old Tights And We’ll Give You 25% Off Your Next Purchase - Guaranteed!</h6>
+						<p>We consider the environment in everything we do. That’s why at The Legwear Co.., we run an exclusive recycling
+							program for all of your old hosiery. When you’ve got every ounce of life out of your old tights and you’re
+							ready for a new pair, get in touch with us! All we ask is for you to return your old tights, as well as any
+							other 3 pairs you have lying around, and we’ll give you a whopping 25% off your next pair!
+
+							<br>*terms and conditions apply</p>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- One Column - Centered Content -->
+<section class="single-column less-pad instagram">
+	<div class="container">
+		<div class="row justify-content-center">
+			<div class="col-md-9 col-lg-7 text-center">
+				<h2>Women Can't Stop Talking About How Comfortable The Legwear Co. Tights Really Are!</h2>
+				<img class="img-fluid lazyload mb-5 view-animation fade-top max-width-image insta-icon" data-sizes="auto"
+					data-original-src="./assets/prod/images/instagram.png">
+			</div>
+		</div>
+		<div class="row justify-content-center text-center">
+			<div class="col-md-4">
+				<img class="img-fluid lazyload mb-5 mb-lg-0 view-animation fade-right max-width-image" data-sizes="auto"
+					data-original-src="./assets/prod/images/insta1.jpg">
+			</div>
+			<div class="col-md-4">
+				<img class="img-fluid lazyload mb-5 mb-lg-0 view-animation fade-top max-width-image" data-sizes="auto"
+					data-original-src="./assets/prod/images/insta3.jpg">
+			</div>
+			<div class="col-md-4">
+				<img class="img-fluid lazyload mb-5 mb-lg-0 view-animation fade-left max-width-image" data-sizes="auto"
+					data-original-src="./assets/prod/images/insta2.jpg">
+			</div>
+		</div>
+		<div class="row justify-content-center">
+			<div class="col-md-8 col-lg-6">
+				<div class="btn-section text-center mt-5">
+					<a href="#claim-your-free-consultation" class="btn btn-primary">get yours now</a>
+					<p> 120-Day Satisfaction Guarantee </p>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- FAQ Section - If you're not using this be sure to comment out the SCSS and JS files named "accordion" -->
+<section class="faq aussie-map">
+	<div class="container">
+		<div class="row justify-content-center">
+			<div class="col-md-8 col-lg-6">
+				<h2 class="text-center">Still Have Questions? Here Is What We Get Asked The Most By Our Customers…</h2>
+			</div>
+			<div class="col-md-10">
+				<dl class="accordion">
+					<dt class="active">What makes The Legwear Co. different?</dt>
+					<dd>Everyone knows tights have a relatively short life cycle and often the product ends in the landfill just after
+						one or two uses. This is why The Legwear Co. has spent the past seven years developing longer-lasting, more
+						durable products. Our mission is to make the best quality hosiery tights you can buy. Most hosiery products on
+						the market are poorly manufactured and ladder or tear after just a few wears, this has a huge impact on the
+						environment.
+						Our legwear pieces are designed to last. If you don’t like them, or if you need a different size, simply send them
+						back within 120 days and we will refund you or replace them for the right size.
+					</dd>
+					<dt>How does The Legwear Co contribute to reducing garment waste?</dt>
+					<dd>Our 50 Denier ECO Tights are manufactured using recycled yarn, by using 91% recycled polyamide and 9% elastane.
+						Our packaging containing zero plastic and is 100% recyclable so there’s no reason for it to end up in a
+						landfill. This is just the beginning of what we hope to achieve in showing our dedication to incorporating
+						sustainability into our brand and our hope that we can prove sustainability is possible in the hosiery
+						industry. Our Sustainable Hosiery Initiative also allows our customers to send in their waste hosiery and
+						leggings for us to recycle and save from landfill.</dd>
+					<dt>Why are other brands so detrimental to the environment?</dt>
+					<dd>The production of nylon releases nitrous oxide into the atmosphere, a greenhouse gas and huge contributor to
+						climate change. Because nylon is made from petrochemicals, washing nylon garments also emits harmful
+						microfibres into our waterways, endangering marine life. With the right efforts and incentives, we could stop
+						producing it entirely, and still have enough nylon to create new garments.
+						Cheaply-made hosiery is one of the biggest contributors to textile waste, because, as all women know, once a
+						pair of tights get a ladder that runs, said pair has, unfortunately, run its course (pardon the pun), and must
+						be retired. So hosiery is, by its very nature unsustainable, as the shelf life on legwear is less than a
+						season.</dd>
+					<dt>What is The Sustainable Hosiery Initiative?</dt>
+					<dd>We are not just an eco-friendly fashion brand. Each customer gets the chance to return any unwanted/old hosiery
+						for us to recycle free of charge. This can be any brand, not just products purchased from TLC. We will then
+						recycle this material and save it from ending up in landfill.
+						Our plan is to recover as much waste hosiery from households around the world as possible. We continue to
+						explore how we can use this waste to create our own yarn that can be made back into hosiery. Creating a
+						completely sustainable & verticle manufacturing process.</dd>
+				</dl>
+			</div>
+		</div>
+		<div class="row justify-content-center">
+			<div class="col-md-8 col-lg-6">
+				<div class="btn-section text-center mt-5">
+					<a href="#claim-your-free-consultation" class="btn btn-primary">get yours now</a>
+					<p> 120-Day Satisfaction Guarantee </p>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- Custom Scripts -->
+<script type="text/javascript" src="assets/prod/js/main.js"></script>
+
+</body>
+</html>
